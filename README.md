@@ -1,6 +1,10 @@
 # Hi, I'm Kurt!
 
-I'm a freshman at De La Salle University (DLSU), taking BS Information Security. I build small tools for things I actually need, and I'm learning C along the way.
+I'm a first-year BS Information Security student at De La Salle University – Manila and an OWWA-EDSP scholar. I'm interested in cybersecurity, networking and systems development, and I like building small tools for things I actually need.
+
+**Looking for opportunities to develop my skills in protecting digital systems.**
+
+**[Portfolio](https://kurt-encarnacion.pages.dev)** · **[Resume (PDF)](assets/Kurt_Encarnacion_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/kurt-encarnacion)** · **[Email](mailto:kurtenca05@gmail.com)**
 
 ## Selected work
 
@@ -31,11 +35,35 @@ I'm a freshman at De La Salle University (DLSU), taking BS Information Security.
 </tr>
 </table>
 
+## Research and hardware
+
+- **SEATRACK, automated classroom attendance** (2026, project leader, team of 5). A 12-seat prototype that pairs seat pressure sensors with RFID cards. It recorded 118 of 120 expected entries correctly and cut attendance time from 4.8 to 0.6 minutes per session. Won Best Capstone Project.
+- **Shallot-derived quercetin for lupus** (2025, co-lead, team of 5). A study combining molecular docking, drug-likeness prediction, HPLC and a laboratory protein assay. Won 1st place in Life Science (Team) at the Division Science and Technology Fair, Cavite Province, and reached the regional fair.
+- **QuakEscape, evacuation route planner** (2024, co-lead, team of 5). I helped set requirements, designed the interface and tested a web planner that weighs smoke and crowding when choosing routes.
+- **SaltTech, salt harvesting robot** (2023, prototype lead). I built and programmed a Bluetooth-controlled Arduino robot for coastal salt harvesters. Won 3rd place in Robotics and Intelligent Machines (Team) at the Division Science and Technology Fair, Cavite Province.
+
+## Experience and leadership
+
+- **DLSU campus organizations** (Oct. 2026 – present)
+  - Google Developer Groups on Campus: Committee Officer, Educators
+  - La Salle Computer Society: Junior Officer
+  - Lasallian Scholars Society: Junior Officer
+  - IEEE Industrial Electronics & Photonics Philippine Joint Chapter: Documentation Associate
+- **McDonald's Alapan** (May – Oct. 2026): Crew, Guest Experience Leader
+- **P-VALUE Research Club** (Jun. 2025 – Mar. 2026): Co-Chairperson, Research Documentation and Design Committee. I led quality assurance and checked the structural compliance of more than 1,000 research papers, and was invited back as a resource speaker in September 2026.
+
+## Education
+
+- **De La Salle University – Manila**: BS Information Security, expected Feb. 2030
+- **Emiliano Tria Tirona Memorial National Integrated High School**: STEM, 2024 – 2026. With High Honors, ranked 5th of 981 graduates
+
 ## How I work with AI
 
-I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission.
+I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted.
 
 ## Tools
 
-**Languages:** C, HTML, CSS, JavaScript<br>
-**Also used:** Git, GitHub, Make, Netlify
+**Programming:** C, Python, HTML, CSS, JavaScript<br>
+**Hardware:** Arduino IDE, Tinkercad<br>
+**Research:** Jamovi, SwissADME, OSIRIS, PASS<br>
+**Also used:** Git, GitHub, Make, Netlify, Microsoft Office, Google Workspace
