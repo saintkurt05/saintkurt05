@@ -25,10 +25,10 @@ I'm a first-year BS Information Security student at De La Salle University – M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://christmas-for-you-0524.netlify.app/"><img src="assets/christmas.png" alt="A wrapped gift on a dark background with the words: A little something for you"></a>
-<h3><a href="https://github.com/saintkurt05/Christmas-Date">A Little Christmas Date</a></h3>
-<p>An interactive invitation wrapped like a digital present, with falling snow, an RSVP, and a music-box "Jingle Bells" generated in the browser. One HTML file, no libraries. <a href="https://christmas-for-you-0524.netlify.app/">Open it live</a>.</p>
-<p><sub>HTML · CSS · JavaScript · Web Audio API</sub></p>
+<a href="https://github.com/saintkurt05/albularyo"><img src="assets/albularyo.png" alt="Albularyo report viewer, with a cigar-smoking Kapre in a tree beside log lines of failed SSH logins"></a>
+<h3><a href="https://github.com/saintkurt05/albularyo">Albularyo</a></h3>
+<p>Reads SSH logs, finds brute-force logins, and diagnoses each attacker as a Kapre from Philippine folklore, with the real technical explanation beside it. It has no dependencies, a web report viewer, and a published benchmark that lists every miss and false alarm.</p>
+<p><sub>C11 · Make · HTML · CSS · JavaScript</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/saintkurt05/pamasko-ni-ninong"><img src="assets/pamasko.png" alt="Pamasko ni Ninong opening page, with a parol, three smiling gift boxes and a button to open the gift"></a>
