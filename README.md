@@ -63,7 +63,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 
 ## How I work with AI
 
-I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted.
+I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong was built with Claude.
 
 ## Tools
 
