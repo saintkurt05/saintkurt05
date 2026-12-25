@@ -25,9 +25,9 @@ I'm a first-year BS Information Security student at De La Salle University – M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/saintkurt05/albularyo"><img src="assets/albularyo.png" alt="Albularyo report viewer, with a cigar-smoking Kapre in a tree beside log lines of failed SSH logins"></a>
+<a href="https://saintkurt05.github.io/Albularyo/"><img src="assets/albularyo.png" alt="Albularyo report viewer, with a cigar-smoking Kapre in a tree beside log lines of failed SSH logins"></a>
 <h3><a href="https://github.com/saintkurt05/albularyo">Albularyo</a></h3>
-<p>Reads SSH logs, finds brute-force logins, and diagnoses each attacker as a Kapre from Philippine folklore, with the real technical explanation beside it. It has no dependencies, a web report viewer, and a published benchmark that lists every miss and false alarm.</p>
+<p>Reads SSH logs, finds brute-force logins, and diagnoses each attacker as a Kapre from Philippine folklore, with the real technical explanation beside it. It has no dependencies, a web report viewer, and a published benchmark that lists every miss and false alarm. <a href="https://saintkurt05.github.io/Albularyo/">Open it live</a>.</p>
 <p><sub>C11 · Make · HTML · CSS · JavaScript</sub></p>
 </td>
 <td width="50%" valign="top">
