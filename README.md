@@ -11,9 +11,9 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/saintkurt05/Machine-Project-for-CCPROG1-BALATRO-ASSIST"><img src="assets/balatro.png" alt="Balatro Assist in a terminal, with a pair of fives selected and a live score preview of 240"></a>
+<a href="https://github.com/saintkurt05/Machine-Project-for-CCPROG1-BALATRO-ASSIST"><img src="assets/balatro.png" alt="Balatro Assist title screen, with a block-letter logo, five playing cards and a menu on a red and blue swirl"></a>
 <h3><a href="https://github.com/saintkurt05/Machine-Project-for-CCPROG1-BALATRO-ASSIST">Balatro Assist</a></h3>
-<p>A terminal companion that scores poker hands the way Balatro does, with 30 Jokers and a live Chips x Mult preview. It started as my first-year machine project. The scoring engine has 84 automated checks.</p>
+<p>A terminal companion that scores poker hands the way Balatro does, with 30 Jokers, a live Chips x Mult preview and a best-play finder. It started as my first-year machine project. The scoring engine has 84 automated checks. <a href="https://kurt-encarnacion.pages.dev/#balatro">Play it in your browser</a>.</p>
 <p><sub>C99 · Make · Python (UI tests)</sub></p>
 </td>
 <td width="50%" valign="top">
