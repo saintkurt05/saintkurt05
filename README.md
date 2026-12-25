@@ -26,11 +26,15 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <tr>
 <td width="50%" valign="top">
 <a href="https://christmas-for-you-0524.netlify.app/"><img src="assets/christmas.png" alt="A wrapped gift on a dark background with the words: A little something for you"></a>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/saintkurt05/Christmas-Date">A Little Christmas Date</a></h3>
 <p>An interactive invitation wrapped like a digital present, with falling snow, an RSVP, and a music-box "Jingle Bells" generated in the browser. One HTML file, no libraries. <a href="https://christmas-for-you-0524.netlify.app/">Open it live</a>.</p>
 <p><sub>HTML · CSS · JavaScript · Web Audio API</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/saintkurt05/pamasko-ni-ninong"><img src="assets/pamasko.png" alt="Pamasko ni Ninong opening page, with a parol, three smiling gift boxes and a button to open the gift"></a>
+<h3><a href="https://github.com/saintkurt05/pamasko-ni-ninong">Pamasko ni Ninong</a></h3>
+<p>A Christmas gift tracker for ninongs and ninangs who send pamasko through GCash. Each inaanak gets a private link with a gift to unwrap, and an admin page tracks who has been sent theirs. GCash details are encrypted in the database.</p>
+<p><sub>JavaScript · Cloudflare Workers · D1 (SQLite) · GSAP</sub></p>
 </td>
 </tr>
 </table>
