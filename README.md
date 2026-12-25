@@ -17,10 +17,10 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <p><sub>C99 · Make · Python (UI tests)</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/saintkurt05/DLSU-CCS-Term-1-Grade-Tracker"><img src="assets/grade-tracker.png" alt="Grade Tracker overview page, filled with sample data"></a>
-<h3><a href="https://github.com/saintkurt05/DLSU-CCS-Term-1-Grade-Tracker">Term 1 Grade Tracker</a></h3>
-<p>I have scholarships with retention grades, so I made a tracker that computes weighted grades and GWA, and shows the scores I still need to reach a target. Data stays in the browser.</p>
-<p><sub>HTML · CSS · JavaScript</sub></p>
+<a href="https://github.com/saintkurt05/phishing-email-checker"><img src="assets/phishing-checker.png" alt="Phishing Email Checker home page, with an upload box and cards for four made-up scam emails marked High risk"></a>
+<h3><a href="https://github.com/saintkurt05/phishing-email-checker">Phishing Email Checker</a></h3>
+<p>Checks a saved email for signs of phishing, gives it a risk score, and explains each red flag in plain words. It looks for scams that imitate GCash, Maya, local banks and couriers, and never opens links or attachments. It has 254 automated tests.</p>
+<p><sub>Python · Streamlit · pytest</sub></p>
 </td>
 </tr>
 <tr>
@@ -63,7 +63,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 
 ## How I work with AI
 
-I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong was built with Claude.
+I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong and Phishing Email Checker were built with Claude.
 
 ## Tools
 
