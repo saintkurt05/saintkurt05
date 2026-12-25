@@ -17,9 +17,9 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <p><sub>C99 · Make · Python (UI tests)</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/saintkurt05/phishing-email-checker"><img src="assets/phishing-checker.png" alt="Phishing Email Checker home page, with an upload box and cards for four made-up scam emails marked High risk"></a>
+<a href="https://check-before-you-click.streamlit.app"><img src="assets/phishing-checker.png" alt="Phishing Email Checker home page, with an upload box and cards for four made-up scam emails marked High risk"></a>
 <h3><a href="https://github.com/saintkurt05/phishing-email-checker">Phishing Email Checker</a></h3>
-<p>Checks a saved email for signs of phishing, gives it a risk score, and explains each red flag in plain words. It looks for scams that imitate GCash, Maya, local banks and couriers, and never opens links or attachments. It has 254 automated tests.</p>
+<p>Checks a saved email for signs of phishing, gives it a risk score, and explains each red flag in plain words. It looks for scams that imitate GCash, Maya, local banks and couriers, and never opens links or attachments. It has 254 automated tests. <a href="https://check-before-you-click.streamlit.app">Try it live</a>.</p>
 <p><sub>Python · Streamlit · pytest</sub></p>
 </td>
 </tr>
