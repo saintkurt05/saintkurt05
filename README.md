@@ -1,10 +1,18 @@
-# Hi, I'm Kurt!
+<p align="center"><img src="assets/header.svg" width="100%" alt="Hi, I'm Kurt. Pac-Man eats a row of dots, chased by four ghosts."></p>
 
 I'm a first-year BS Information Security student at De La Salle University – Manila and an OWWA-EDSP scholar. I'm interested in cybersecurity, networking and systems development, and I like building small tools for things I actually need.
 
 **Looking for opportunities to develop my skills in protecting digital systems.**
 
-**[Portfolio](https://kurt-encarnacion.pages.dev)** · **[Resume (PDF)](assets/Kurt_Encarnacion_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/kurt-encarnacion)** · **[Email](mailto:kurtenca05@gmail.com)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-2B45FF?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://kurt-encarnacion.pages.dev) [![Resume](https://img.shields.io/badge/Resume-555555?style=for-the-badge)](assets/Kurt_Encarnacion_Resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kurt-encarnacion) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kurtenca05@gmail.com) [![GitHub followers](https://img.shields.io/github/followers/saintkurt05?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/saintkurt05?tab=followers)
+
+## Pac-Man is eating my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saintkurt05/saintkurt05/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saintkurt05/saintkurt05/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contribution graph while ghosts chase him" src="https://raw.githubusercontent.com/saintkurt05/saintkurt05/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
 ## Selected work
 
@@ -13,7 +21,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <td width="50%" valign="top">
 <a href="https://github.com/saintkurt05/CashSnap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cashsnap-dark.png"><img src="assets/cashsnap-light.png" alt="CashSnap on a Mac with made-up figures, showing net worth, safe to spend per day, survival runway and upcoming bills"></picture></a>
 <h3><a href="https://github.com/saintkurt05/CashSnap">CashSnap</a></h3>
-<p>A calm iPhone and Mac app for accounts, bills and crypto, set up for Philippine banks and e-wallets. It shows what is safe to spend each day until payday, and reads receipts and bank messages on the device. The two devices sync directly over Wi-Fi with no cloud, no sign-up and no bank login. It has 299 automated tests. <a href="https://github.com/saintkurt05/CashSnap#quick-start">Set it up with a free Apple ID</a>.</p>
+<p>A calm iPhone and Mac app for accounts, bills and crypto, set up for Philippine banks and e-wallets. It shows what is safe to spend each day until payday, and reads receipts and bank messages on the device. The two devices sync directly over Wi-Fi with no cloud, no sign-up and no bank login. It has 356 automated tests. <a href="https://github.com/saintkurt05/CashSnap#quick-start">Set it up with a free Apple ID</a>.</p>
 <p><sub>Swift · SwiftUI · SwiftData · MultipeerConnectivity</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -67,7 +75,22 @@ I wrote the graded version of Balatro Assist without AI. After the course ended,
 
 ## Tools
 
-**Programming:** C, Python, HTML, CSS, JavaScript<br>
-**Hardware:** Arduino IDE, Tinkercad<br>
-**Research:** Jamovi, SwissADME, OSIRIS, PASS<br>
-**Also used:** Git, GitHub, Make, Netlify, Microsoft Office, Google Workspace
+**Programming**<br>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+**Hardware**<br>
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?style=for-the-badge&logo=autodesk&logoColor=white)
+
+**Research**<br>
+![Jamovi](https://img.shields.io/badge/Jamovi-4B5563?style=for-the-badge) ![SwissADME](https://img.shields.io/badge/SwissADME-4B5563?style=for-the-badge) ![OSIRIS](https://img.shields.io/badge/OSIRIS-4B5563?style=for-the-badge) ![PASS](https://img.shields.io/badge/PASS-4B5563?style=for-the-badge)
+
+**Also used**<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D4C41?style=for-the-badge&logo=gnu&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00857E?style=for-the-badge&logo=netlify&logoColor=white) ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+## GitHub activity
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=saintkurt05&theme=github-dark-blue&hide_border=true"><img src="https://streak-stats.demolab.com/?user=saintkurt05&hide_border=true" alt="Total contributions, current streak and longest streak"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=saintkurt05&hide_border=true&bg_color=0D1117&color=C9D1D9&line=FFE100&point=FFFFFF"><img src="https://github-readme-activity-graph.vercel.app/graph?username=saintkurt05&hide_border=true&bg_color=FFFFFF&color=24292F&line=2B45FF&point=24292F" width="100%" alt="My GitHub contributions over the last month"></picture>
