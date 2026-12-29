@@ -11,6 +11,17 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/saintkurt05/Pitaka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pitaka-dark.png"><img src="assets/pitaka-light.png" alt="Pitaka on a Mac with made-up figures, showing net worth, safe to spend per day, survival runway and upcoming bills"></picture></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/saintkurt05/Pitaka">Pitaka</a></h3>
+<p>A calm iPhone and Mac app for accounts, bills and crypto, set up for Philippine banks and e-wallets. It shows what is safe to spend each day until payday, and reads receipts and bank messages on the device.</p>
+<p>The two devices sync directly over Wi-Fi with no cloud, no sign-up and no bank login. It has 299 automated tests. <a href="https://github.com/saintkurt05/Pitaka#quick-start">Set it up with a free Apple ID</a>.</p>
+<p><sub>Swift · SwiftUI · SwiftData · MultipeerConnectivity</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/saintkurt05/Machine-Project-for-CCPROG1-BALATRO-ASSIST"><img src="assets/balatro.png" alt="Balatro Assist title screen, with a block-letter logo, five playing cards and a menu on a red and blue swirl"></a>
 <h3><a href="https://github.com/saintkurt05/Machine-Project-for-CCPROG1-BALATRO-ASSIST">Balatro Assist</a></h3>
 <p>A terminal companion that scores poker hands the way Balatro does, with 30 Jokers, a live Chips x Mult preview and a best-play finder. It started as my first-year machine project. The scoring engine has 84 automated checks. <a href="https://kurt-encarnacion.pages.dev/#balatro">Play it in your browser</a>.</p>
@@ -63,7 +74,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 
 ## How I work with AI
 
-I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong and Phishing Email Checker were built with Claude.
+I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong, Phishing Email Checker and Pitaka were built with Claude.
 
 ## Tools
 
