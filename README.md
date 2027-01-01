@@ -45,6 +45,14 @@ I'm a first-year BS Information Security student at De La Salle University – M
 <p><sub>JavaScript · Cloudflare Workers · D1 (SQLite) · GSAP</sub></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://check-before-you-click.streamlit.app"><img src="assets/phishing-checker.png" align="left" width="48%" alt="Phishing Email Checker home page, with a language switch, an upload box and cards for four made-up scam emails"></a>
+<h3><a href="https://github.com/saintkurt05/Phishing-Email-Checker">Phishing Email Checker</a></h3>
+<p>Checks a saved email for signs of phishing, gives it a risk score, and explains each red flag in plain English or Filipino. It looks for scams that imitate GCash, Maya, local banks, telcos and couriers. Version 2 also finds scam links in QR codes and programs disguised as documents, and can hide personal details in reports. It never opens links or runs attachments. It has 772 automated tests and a published benchmark that lists every miss and false alarm. <a href="https://check-before-you-click.streamlit.app">Try it with the samples</a>.</p>
+<p><sub>Python · Streamlit · GitHub Actions</sub></p>
+</td>
+</tr>
 </table>
 
 ## Research and hardware
