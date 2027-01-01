@@ -49,6 +49,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 
 ## Research and hardware
 
+- **[Two Heads in a Row](https://github.com/saintkurt05/two-heads-moments), a Lean 4 proof** (2027). A machine-checked proof that the moments and cumulants of the wait for two heads in a row are even, a pattern the OEIS lists as "appears to be". Part of it was already known, and the page says which. The proof and code were made with Claude.
 - **SEATRACK, automated classroom attendance** (2026, project leader, team of 5). A 12-seat prototype that pairs seat pressure sensors with RFID cards. It recorded 118 of 120 expected entries correctly and cut attendance time from 4.8 to 0.6 minutes per session. Won Best Capstone Project.
 - **Shallot-derived quercetin for lupus** (2025, co-lead, team of 5). A study combining molecular docking, drug-likeness prediction, HPLC and a laboratory protein assay. Won 1st place in Life Science (Team) at the Division Science and Technology Fair, Cavite Province, and reached the regional fair.
 - **QuakEscape, evacuation route planner** (2024, co-lead, team of 5). I helped set requirements, designed the interface and tested a web planner that weighs smoke and crowding when choosing routes.
@@ -71,7 +72,7 @@ I'm a first-year BS Information Security student at De La Salle University – M
 
 ## How I work with AI
 
-I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong, Phishing Email Checker and CashSnap were built with Claude.
+I wrote the graded version of Balatro Assist without AI. After the course ended, I refactored and extended it with help from Claude, with my instructor's permission. QuakEscape was also AI-assisted. Pamasko ni Ninong, Phishing Email Checker and CashSnap were built with Claude. The Two Heads in a Row proof was written by Claude and checked by Lean.
 
 ## Tools
 
